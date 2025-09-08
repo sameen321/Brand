@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="checkout.css">
+    <link rel="icon" href="logo-symbol.png">
+    <link rel="stylesheet" href="footer.css">
+    <link rel="stylesheet" href="nav.css">
+    <title>Brand</title>
+
+</head>
+
+<body>
+    <!-- .....header.... -->
+  
+    <div class="navmain-container">
+        <nav class="topnav">
+            <div class="nav-left">
+                <img src="google-home-icon.png" alt="">
+            </div>
+            <div class="nav-center">
+                <input type="text" placeholder="Search here...">
+                <select>
+                    <option>All Categories</option>
+                    <option>Photos</option>
+                    <option>Videos</option>
+                    <option>Services</option>
+                </select>
+                <button>Search</button>
+            </div>
+            <div class="nav-right">
+                <div class="nav-icon">
+                    <img src="profile.png" alt="">
+                    <span>Profile</span>
+                </div>
+                <div class="nav-icon">
+                    <img src="message-4-fill.png" alt="">
+                    <span>Message</span>
+                </div>
+                <div class="nav-icon">
+                    <img src="heart (1).png" alt="">
+                    <span>Orders</span>
+                </div>
+                <div class="nav-icon">
+                    <img src="cart.png" alt="">
+                    <span>Cart</span>
+                </div>
+            </div>
+        </nav>
+    </div>
+    <div class="subnavbar-main-container">
+        <div class="sub-navbar">
+            <div class="sub-right">
+                <ul class="nav-links">
+                    <li><span> ☰ </span> <a href="index.html">All Category</a></li>
+                    <li><a href="#">Hot Offers</a></li>
+                    <li><a href="#">Gift Boxes</a></li>
+                    <li><a href="#">Projects</a></li>
+                    <li><a href="menuitem.html">Menu Item</a></li>
+                    <li class="dropdown-link">
+                        <a href="#">Help ▼</a>
+                        <div class="dropdown-menu">
+                            <a href="#">Customer Support</a>
+                            <a href="#">FAQs</a>
+                            <a href="#">Contact Us</a>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+            <div class="sub-left">
+                <div class="dropdown">
+                    <span class="dropdown-toggle">English, USD ▼</span>
+                    <div class="dropdown-menu">
+                        <p><strong>Language</strong></p>
+                        <a href="#">English</a>
+                        <a href="#">Spanish</a>
+                        <hr>
+                        <p><strong>Currency</strong></p>
+                        <a href="#">USD</a>
+                        <a href="#">EUR</a>
+                    </div>
+                </div>
+                <div class="dropdown">
+                    <span class="dropdown-toggle">Ship to <img src="flag-germany.png" alt=""> ▼</span>
+                    <div class="dropdown-menu">
+                        <a href="#">United States</a>
+                        <a href="#">United Kingdom</a>
+                        <a href="#">Germany</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <br><br><br>
+           <div class="home-product-main">
+               <div class="container">
+               <br><br>
+            <!-- Cart Section -->
+            <div class="cart">
+                <div class="cart-items">
+                    <h2>My cart (3)</h2>
+
+                    <!-- Item 1 -->
+                    <div class="item">
+                        <div class="item-img">
+                            <img src="tshirt.png" alt="T-shirt">
+                        </div>
+                        <div class="item-info">
+                            <p><strong>T-shirt</strong></p>
+                            <p>Size: Medium, Color: Blue</p>
+                        </div>
+                        <div class="item-actions">
+                            <p>$79.99</p>
+                            <select>
+                                <option>1</option>
+                                <option>2</option>
+                                <option>3</option>
+                                <option selected>9</option>
+                            </select>
+                
+                        </div>
+                    </div>
+
+                    <!-- Item 2 -->
+                    <div class="item">
+                        <div class="item-img">
+                            <img src="jacket.png" alt="Jacket">
+                        </div>
+                        <div class="item-info">
+                            <p><strong>Jacket</strong></p>
+                            <p>Size: Medium, Color: Blue</p>
+                        </div>
+                        <div class="item-actions">
+                            <p>$39.00</p>
+                            <select>
+                                <option>1</option>
+                                <option selected>3</option>
+                                <option>5</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- Item 3 -->
+                    <div class="item">
+                        <div class="item-img">
+                            <img src="court.png" alt="Shirt">
+                        </div>
+                        <div class="item-info">
+                            <p><strong>court</strong></p>
+                            <p>Size: Medium, Color: White</p>
+                        </div>
+                        <div class="item-actions">
+                            <p>$170.50</p>
+                            <select>
+                                <option selected>1</option>
+                                <option>2</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- Buttons at bottom of cart -->
+                    <div class="cart-bottom-btns">
+                        <button class="btn btn-remove">Remove all</button>
+                        <button class="btn btn-save">Back to shop</button>
+                    </div>
+                </div>
+
+
+                <!-- Summary -->
+                <div class="summary">
+                    <h3>Summary</h3>
+                    <p><span>Subtotal:</span> <span>$1403.97</span></p>
+                    <p><span>Discount:</span> <span style="color:red">- $60.00</span></p>
+                    <p><span>Tax:</span> <span style="color:green">+ $14.00</span></p>
+                    <p class="total"><span>Total:</span> <span>$1357.97</span></p>
+                    <button class="checkout">Checkout</button>
+                </div>
+            </div>
+
+            <!-- Saved for Later -->
+            <div class="saved">
+                <h3>Saved for later</h3>
+                <div class="saved-items">
+                    <div class="saved-item">
+                        <img src="6.jpg" alt="">
+                        <p>$99.50</p>
+                        <p>Camera</p>
+                        <button>Move to cart</button>
+                    </div>
+                    <div class="saved-item">
+                        <img src="7.jpg" alt="">
+                        <p>$99.50</p>
+                        <p>Laptop</p>
+                        <button>Move to cart</button>
+                    </div>
+                    <div class="saved-item">
+                        <img src="5.jpg" alt="">
+                        <p>$99.50</p>
+                        <p>Smart Watch</p>
+                        <button>Move to cart</button>
+                    </div>
+                    <div class="saved-item">
+                        <img src="4.jpg" alt="">
+                        <p>$99.50</p>
+                        <p>Laptop</p>
+                        <button>Move to cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+
+        <!-- promo banner -->
+        <div class="promo-banner">
+            <div class="promo-left">
+                <h2>Super discount on more than 100 USD</h2>
+                <p>Have you ever finally just write dummy info</p>
+            </div>
+            <div class="promo-right">
+                <a href="#" class="promo-btn">Shop now</a>
+            </div>
+        </div>
+
+        <br><br>
+
+    </div>
+    <!-- footer -->
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-section brand">
+                <div class="brand-logo">
+                    <img src="google-home-icon.png" alt="logo" />
+                </div>
+                <p>Best information about the company goes here but now lorem ipsum is</p>
+                <div class="social-icons">
+                    <img src="facebook.png" alt="fb" />
+                    <img src="twitter.png" alt="tw" />
+                    <img src="linkedin-with-circle.png" alt="ln" />
+                    <img src="instagram-solid.png" alt="ig" />
+                    <img src="youtube-with-circle.png" alt="yt" />
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <h4>About</h4>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Find Store</a></li>
+                    <li><a href="#">Categories</a></li>
+                    <li><a href="#">Blogs</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4>Partnership</h4>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Find Store</a></li>
+                    <li><a href="#">Categories</a></li>
+                    <li><a href="#">Blogs</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4>Information</h4>
+                <ul>
+                    <li><a href="#">Help Center</a></li>
+                    <li><a href="#">Money Refund</a></li>
+                    <li><a href="#">Shipping</a></li>
+                    <li><a href="#">Contact us</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4>For users</h4>
+                <ul>
+                    <li><a href="#">Login</a></li>
+                    <li><a href="#">Register</a></li>
+                    <li><a href="#">Settings</a></li>
+                    <li><a href="#">My Orders</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section app-download">
+                <h4>Get app</h4>
+                <img src="market-button.png" alt="App Store" />
+                <img src="Group.png" alt="Google Play" />
+            </div>
+        </div>
+        <div class="main-footer-bottom-container">
+            <div class="footer-bottom">
+                <p>© 2023 Ecommerce.</p>
+                <div class="language-selector">
+                    <img src="Group 986.png" alt="US Flag" />
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+</body>
+
+</html>

@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brand</title>
+    <link rel="stylesheet" href="menuitem.css">
+    <link rel="stylesheet" href="nav.css">
+    <link rel="stylesheet" href="footer.css">
+    <link rel="icon" href="logo-symbol.png">
+    <script src="script.js"></script>
+</head>
+
+<body>
+    <!-- .....header.... -->
+    <div class="navmain-container">
+        <nav class="topnav">
+            <div class="nav-left">
+                <img src="google-home-icon.png" alt="">
+            </div>
+            <div class="nav-center">
+                <input type="text" placeholder="Search here...">
+                <select>
+                    <option>All Categories</option>
+                    <option>Photos</option>
+                    <option>Videos</option>
+                    <option>Services</option>
+                </select>
+                <button>Search</button>
+            </div>
+            <div class="nav-right">
+                <div class="nav-icon">
+                    <img src="profile.png" alt="">
+                    <span>Profile</span>
+                </div>
+                <div class="nav-icon">
+                    <img src="message-4-fill.png" alt="">
+                    <span>Message</span>
+                </div>
+                <div class="nav-icon">
+                    <img src="heart (1).png" alt="">
+                    <span>Orders</span>
+                </div>
+                <div class="nav-icon">
+                    <img src="cart.png" alt="">
+                    <span>Cart</span>
+                </div>
+            </div>
+        </nav>
+    </div>
+    <div class="subnavbar-main-container">
+        <div class="sub-navbar">
+            <div class="sub-right">
+                <ul class="nav-links">
+                    <li><span> ☰ </span> <a href="index.html">All Category</a></li>
+                    <li><a href="#">Hot Offers</a></li>
+                    <li><a href="#">Gift Boxes</a></li>
+                    <li><a href="#">Projects</a></li>
+                    <li><a href="menuitem.html">Menu Item</a></li>
+                    <li class="dropdown-link">
+                        <a href="#">Help ▼</a>
+                        <div class="dropdown-menu">
+                            <a href="#">Customer Support</a>
+                            <a href="#">FAQs</a>
+                            <a href="#">Contact Us</a>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+            <div class="sub-left">
+                <div class="dropdown">
+                    <span class="dropdown-toggle">English, USD ▼</span>
+                    <div class="dropdown-menu">
+                        <p><strong>Language</strong></p>
+                        <a href="#">English</a>
+                        <a href="#">Spanish</a>
+                        <hr>
+                        <p><strong>Currency</strong></p>
+                        <a href="#">USD</a>
+                        <a href="#">EUR</a>
+                    </div>
+                </div>
+                <div class="dropdown">
+                    <span class="dropdown-toggle">Ship to <img src="flag-germany.png" alt=""> ▼</span>
+                    <div class="dropdown-menu">
+                        <a href="#">United States</a>
+                        <a href="#">United Kingdom</a>
+                        <a href="#">Germany</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- menu items list -->
+
+    <div class="home-product-main">
+
+
+        <div class="breadcrumb-wrapper">
+            <div class="breadcrumb">
+                <a href="#">Home</a>
+                <span>›</span>
+                <a href="#">Clothings</a>
+                <span>›</span>
+                <a href="#">Men’s wear</a>
+                <span>›</span>
+                <span class="current">Summer clothing</span>
+            </div>
+        </div>
+
+        <div class="inner-product">
+            <div class="filters">
+                <!-- left side slider -->
+
+                <div class="sidebar">
+                    <div class="filter-section">
+                        <h4>Category <span class="arrow">▼</span></h4>
+                        <ul>
+                             <li>Mobile accessory</li>
+                            <li>Interior</li>
+                            <li>Clothes</li>
+                            <li>Modern tech</li>
+                        </ul>
+                        <span class="see-all">See all</span>
+                    </div>
+
+                    <div class="filter-section">
+                        <h4>Brands <span class="arrow">▼</span></h4>
+                        <label><input type="checkbox"> Samsung</label>
+                        <label><input type="checkbox"> Apple</label>
+                        <label><input type="checkbox"> Huawei</label>
+                        <label><input type="checkbox"> Poco</label>
+                        <label><input type="checkbox"> Lenovo</label>
+                        <span class="see-all">See all</span>
+                    </div>
+
+                    <div class="filter-section">
+                        <h4>Features <span class="arrow">▼</span></h4>
+                        <label><input type="checkbox"> Metallic</label>
+                        <label><input type="checkbox"> Plastic cover</label>
+                        <label><input type="checkbox"> 8GB Ram</label>
+                        <label><input type="checkbox"> Super power</label>
+                        <label><input type="checkbox"> Large Memory</label>
+                        <span class="see-all">See all</span>
+                    </div>
+
+                    <div class="filter-section">
+                        <h4>Price range <span class="arrow">▼</span></h4>
+                        <div class="slider-container">
+                            <input type="range" min="0" max="1000" value="100">
+                            <!-- <input type="range" min="0" max="1000" value="900"> -->
+                        </div>
+                        <div class="price-inputs">
+                            <div>
+                                <label>Min</label>
+                                <input type="text" placeholder="0">
+                            </div>
+                            <div>
+                                <label>Max</label>
+                                <input type="text" placeholder="999999">
+                            </div>
+                        </div>
+                        <button class="apply-btn">Apply</button>
+                    </div>
+
+
+                    <div class="filter-section">
+                        <h4>Condition <span class="arrow">▼</span></h4>
+                        <div class="condition-options">
+                            <label><input type="radio" name="condition"> Any</label>
+                            <label><input type="radio" name="condition"> Refurbished</label>
+                            <label><input type="radio" name="condition"> Brand new</label>
+                            <label><input type="radio" name="condition"> Old items</label>
+                        </div>
+                    </div>
+
+                    <div class="filter-section">
+                        <h4>Ratings <span class="arrow">▼</span></h4>
+                        <div class="rating-stars">
+                            <label><input type="checkbox"><span>★★★★★</span></label>
+                            <label><input type="checkbox"><span>★★★★★</span></label>
+                            <label><input type="checkbox"><span>★★★☆☆</span></label>
+                            <label><input type="checkbox"><span>★★☆☆☆</span></label>
+                        </div>
+                    </div>
+                </div>
+
+
+
+            </div>
+            <div class="products">
+                <!-- mobile sec -->
+                <div class="filter-bar">
+                    <div class="items-count">
+                        <strong>12,911</strong> items in <strong>Mobile accessory</strong>
+                    </div>
+
+                    <div class="filter-actions">
+                        <label class="verified-checkbox">
+                            <input type="checkbox" />
+                            Verified only
+                        </label>
+
+                        <div class="dropdown-filter">
+                            <select>
+                                <option>Featured</option>
+                                <option>Price Low to High</option>
+                                <option>Price High to Low</option>
+                                <option>Newest</option>
+                            </select>
+                        </div>
+
+                        <div class="layout-toggle">
+                            <button title="Grid View"><i class="grid-icon"><img src="btn-group.png"
+                                        alt=""></i></button>
+                            <button title="List View"><i class="list-icon"><img src="listview.png"
+                                        alt=""></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- products section -->
+
+                <div class="product-card">
+                    <div class="item-card">
+                        <div class="card-img">
+                            <img src="sofa.webp" alt="Product Image">
+                        </div>
+
+                        <div class="card-body">
+                            <h3 class="product-name">Comfort Sofa</h3>
+
+                            <div class="price-section">
+                                <span class="current-price">$399.00</span>
+                                <span class="old-price">$45.00</span>
+                            </div>
+
+                            <div class="rating">
+                                <span class="stars">★★★★☆</span>
+                                <span class="rating-score">7.5</span>
+                                <span class="orders">· 154 orders</span>
+                                <span class="shipping">· Free Shipping</span>
+                            </div>
+
+                            <p class="desc">Relax in luxury with our plush premium sofa, crafted for both comfort and class.
+                                <br> A perfect fit for modern and cozy living rooms.</p>
+
+                            <div class="bottom-row">
+                                <a href="#" class="view-details">View details</a>
+                                <div class="card-heart"><img src="Vector.png" alt=""></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- pro card 2 -->
+                <div class="product-card">
+                    <div class="item-card">
+                        <div class="card-img">
+                            <img src="chair-sofa.webp" alt="Product Image">
+                        </div>
+
+                        <div class="card-body">
+                            <h3 class="product-name">Comfort Chair Sofa</h3>
+
+                            <div class="price-section">
+                                <span class="current-price">$399.00</span>
+                                <span class="old-price">$40.00</span>
+                            </div>
+
+                            <div class="rating">
+                                <span class="stars">★★★★☆</span>
+                                <span class="rating-score">7.5</span>
+                                <span class="orders">· 154 orders</span>
+                                <span class="shipping">· Free Shipping</span>
+                            </div>
+
+                            <p class="desc">Relax in luxury with our plush premium sofa, crafted for both comfort and class.
+                                <br> A perfect fit for modern and cozy living rooms.</p>
+
+                            <div class="bottom-row">
+                                <a href="#" class="view-details">View details</a>
+                                <div class="card-heart"><img src="Vector.png" alt=""></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- pro card 3 -->
+                <div class="product-card">
+                    <div class="item-card">
+                        <div class="card-img">
+                            <img src="pyala.webp" alt="Product Image">
+                        </div>
+
+                        <div class="card-body">
+                            <h3 class="product-name">Handcrafted Clay Piyala</h3>
+
+                            <div class="price-section">
+                                <span class="current-price">$350.00</span>
+                                <span class="old-price">$199.00</span>
+                            </div>
+
+                            <div class="rating">
+                                <span class="stars">★★★★☆</span>
+                                <span class="rating-score">7.5</span>
+                                <span class="orders">· 154 orders</span>
+                                <span class="shipping">· Free Shipping</span>
+                            </div>
+
+                            <p class="desc">Enjoy traditional tea in this hand-molded piyala that brings back desi charm with every sip.
+                                <br> Perfect for rustic and cultural setups.</p>
+
+                            <div class="bottom-row">
+                                <a href="#" class="view-details">View details</a>
+                                <div class="card-heart"><img src="Vector.png" alt=""></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- pro card 4 -->
+                <div class="product-card">
+                    <div class="item-card">
+                        <div class="card-img">
+                            <img src="gamla.png" alt="Product Image">
+                        </div>
+
+                        <div class="card-body">
+                            <h3 class="product-name">Terracotta Flower Gamla</h3>
+
+                            <div class="price-section">
+                                <span class="current-price">$900.00</span>
+                                <span class="old-price">$590.00</span>
+                            </div>
+
+                            <div class="rating">
+                                <span class="stars">★★★★☆</span>
+                                <span class="rating-score">7.5</span>
+                                <span class="orders">· 154 orders</span>
+                                <span class="shipping">· Free Shipping</span>
+                            </div>
+
+                            <p class="desc">Bring your plants to life with this naturally baked terracotta gamla — durable, eco-friendly, 
+                                <br> and stylish for your garden or balcony.</p>
+
+                            <div class="bottom-row">
+                                <a href="#" class="view-details">View details</a>
+                                <div class="card-heart"><img src="Vector.png" alt=""></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- pro card 5 -->
+                <div class="product-card">
+                    <div class="item-card">
+                        <div class="card-img">
+                            <img src="bed.png" alt="Product Image">
+                        </div>
+
+                        <div class="card-body">
+                            <h3 class="product-name">Soft Sleep Foam Bed</h3>
+
+                            <div class="price-section">
+                                <span class="current-price">$13.499</span>
+                                <span class="old-price">$18.00</span>
+                            </div>
+
+                            <div class="rating">
+                                <span class="stars">★★★★☆</span>
+                                <span class="rating-score">7.5</span>
+                                <span class="orders">· 154 orders</span>
+                                <span class="shipping">· Free Shipping</span>
+                            </div>
+
+                            <p class="desc">Sink into unmatched softness with this orthopedic-grade foam bed designed to enhance your 
+                                <br>sleeping posture and comfort.</p>
+
+                            <div class="bottom-row">
+                                <a href="#" class="view-details">View details</a>
+                                <div class="card-heart"><img src="Vector.png" alt=""></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- pro card 6 -->
+                <div class="product-card">
+                    <div class="item-card">
+                        <div class="card-img">
+                            <img src="lamp.png" alt="Product Image">
+                        </div>
+
+                        <div class="card-body">
+                            <h3 class="product-name">Decorative Standing Lamp</h3>
+
+                            <div class="price-section">
+                                <span class="current-price">$6200.00</span>
+                                <span class="old-price">$480.50</span>
+                            </div>
+
+                            <div class="rating">
+                                <span class="stars">★★★★☆</span>
+                                <span class="rating-score">7.5</span>
+                                <span class="orders">· 154 orders</span>
+                                <span class="shipping">· Free Shipping</span>
+                            </div>
+
+                            <p class="desc">Light up your room with this minimalist standing lamp — sleek design, warm light, 
+                                <br>and perfect for modern or classic interiors.</p>
+
+                            <div class="bottom-row">
+                                <a href="#" class="view-details">View details</a>
+                                <div class="card-heart"><img src="Vector.png" alt=""></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <br><br>
+                <!-- paginations -->
+
+                <div class="pagination-container">
+                    <div class="pagination">
+                        <span class="pagination-text">Show 10</span>
+                        <a href="#" class="page-arrow" aria-label="Previous">&lt;</a>
+                        <a href="menuitem.html" class="page-number active">1</a>
+                        <a href="menuitem2.html" class="page-number ">2</a>
+                        <a href="menuitem3.html" class="page-number ">3</a>
+                        <a href="#" class="page-arrow" aria-label="Next">&gt;</a>
+                    </div>
+                </div>
+
+
+
+            </div>
+
+        </div>
+
+        <br><br>
+        <!-- newsletter -->
+        <div class="newsletter-section">
+            <h3 class="newsletter-heading">Subscribe on our newsletter</h3>
+            <p class="newsletter-text">Get daily news on upcoming offers from many suppliers all over the world</p>
+            <form class="newsletter-form">
+                <div class="input-wrapper">
+                    <span class="email-icon"><img src="email.png"></span>
+                    <input type="email" placeholder="Email" required />
+                </div>
+                <button type="submit">Subscribe</button>
+            </form>
+        </div>
+
+        <!-- footer -->
+
+        <footer class="footer">
+            <div class="footer-container">
+                <div class="footer-section brand">
+                    <div class="brand-logo">
+                        <img src="google-home-icon.png" alt="logo" />
+                    </div>
+                    <p>Best information about the company goes here but now lorem ipsum is</p>
+                    <div class="social-icons">
+                        <img src="facebook.png" alt="fb" />
+                        <img src="twitter.png" alt="tw" />
+                        <img src="linkedin-with-circle.png" alt="ln" />
+                        <img src="instagram-solid.png" alt="ig" />
+                        <img src="youtube-with-circle.png" alt="yt" />
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h4>About</h4>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Find Store</a></li>
+                        <li><a href="#">Categories</a></li>
+                        <li><a href="#">Blogs</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Partnership</h4>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Find Store</a></li>
+                        <li><a href="#">Categories</a></li>
+                        <li><a href="#">Blogs</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Information</h4>
+                    <ul>
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Money Refund</a></li>
+                        <li><a href="#">Shipping</a></li>
+                        <li><a href="#">Contact us</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>For users</h4>
+                    <ul>
+                        <li><a href="#">Login</a></li>
+                        <li><a href="#">Register</a></li>
+                        <li><a href="#">Settings</a></li>
+                        <li><a href="#">My Orders</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section app-download">
+                    <h4>Get app</h4>
+                    <img src="market-button.png" alt="App Store" />
+                    <img src="Group.png" alt="Google Play" />
+                </div>
+            </div>
+            <div class="main-footer-bottom-container">
+                <div class="footer-bottom">
+                    <p>© 2023 Ecommerce.</p>
+                    <div class="language-selector">
+                        <img src="Group 986.png" alt="US Flag" />
+                    </div>
+                </div>
+            </div>
+        </footer>
+</body>
+
+</html>
